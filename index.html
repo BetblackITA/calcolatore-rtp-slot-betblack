@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calcolatore RTP &amp; Volatilità Slot Online | Betblack.it</title>
+  <meta name="description" content="Calcolatore universale gratuito di RTP, margine del banco (House Edge), impatto della volatilità e RTP reale di sessione per slot online. A cura di Betblack.it." />
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+  <style>
+    :root {
+      --bg: #0B0D11;
+      --surface: #13161D;
+      --surface-elevated: #1A1F2B;
+      --border: #252B3B;
+      --border-light: #323A4F;
+      --text: #F3F4F6;
+      --muted: #9CA3AF;
+      --brand: #BD1E56;
+      --brand-hover: #D62463;
+      --brand-glow: rgba(189, 30, 86, 0.28);
+      --brand-soft: rgba(189, 30, 86, 0.14);
+      --green: #10B981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #EF4444;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(180deg, #13161D 0%, #0B0D11 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 20px;
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo-link {
+      display: inline-flex;
+      border-radius: 50%;
+      border: 2px solid var(--brand);
+      box-shadow: 0 0 16px var(--brand-glow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .logo-link:hover {
+      transform: scale(1.06);
+      box-shadow: 0 0 24px rgba(214, 36, 99, 0.5);
+    }
+
+    .logo-img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .brand-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #F472B6;
+      margin-bottom: 3px;
+    }
+
+    header h1 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: var(--brand);
+      color: #FFFFFF;
+      text-decoration: none;
+      border-radius: 9px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background: var(--brand-hover);
+      transform: translateY(-1px);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 28px auto 48px;
+      padding: 0 20px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      border-color: var(--border-light);
+    }
+
+    .tab-btn.active {
+      background: var(--brand);
+      color: #FFFFFF;
+      border-color: var(--brand);
+      box-shadow: 0 4px 14px var(--brand-glow);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 720px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #E5E7EB;
+      margin-bottom: 8px;
+    }
+
+    .label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .label-row label {
+      margin-bottom: 0;
+    }
+
+    .rtp-badge {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--brand-soft);
+      border: 1px solid rgba(189, 30, 86, 0.45);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border-light);
+      border-radius: 9px;
+      font-size: 0.95rem;
+      color: #FFFFFF;
+      background: var(--surface-elevated);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    input[type="number"]:focus {
+      border-color: var(--brand);
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: var(--surface-elevated);
+      border-radius: 999px;
+      outline: none;
+      margin: 12px 0 10px;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--brand);
+      border: 2px solid #FFFFFF;
+      cursor: pointer;
+      box-shadow: 0 0 10px var(--brand-glow);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--brand);
+      border: 2px solid #FFFFFF;
+      cursor: pointer;
+      box-shadow: 0 0 10px var(--brand-glow);
+    }
+
+    .presets {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .preset-btn {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid var(--border-light);
+      background: var(--surface-elevated);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      color: #FFFFFF;
+      border-color: var(--brand);
+    }
+
+    .input-group {
+      margin-bottom: 18px;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      background: var(--surface-elevated);
+      padding: 4px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .mode-switch button {
+      border: none;
+      background: transparent;
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .mode-switch button.active {
+      background: var(--brand);
+      color: #FFFFFF;
+    }
+
+    .vol-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 720px) {
+      .vol-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .vol-btn {
+      padding: 10px 8px;
+      border: 1px solid var(--border-light);
+      background: var(--surface-elevated);
+      color: var(--muted);
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .vol-btn:hover {
+      color: #FFFFFF;
+      border-color: #4B5563;
+    }
+
+    .vol-btn.active {
+      background: var(--brand-soft);
+      color: #FFFFFF;
+      border-color: var(--brand);
+      box-shadow: 0 0 12px var(--brand-glow);
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 720px) {
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .kpi-box {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .kpi-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Oscillation bar */
+    .osc-card {
+      margin-top: 18px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .osc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .osc-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .osc-range-text {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #F472B6;
+    }
+
+    .bar-track {
+      position: relative;
+      height: 12px;
+      background: #0B0D11;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin: 18px 0 12px;
+    }
+
+    .bar-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      background: linear-gradient(90deg, rgba(189,30,86,0.45), #BD1E56, #F472B6);
+      border-radius: 999px;
+      transition: left 0.2s ease, width 0.2s ease;
+    }
+
+    .bar-marker {
+      position: absolute;
+      top: -6px;
+      width: 4px;
+      height: 22px;
+      background: #FFFFFF;
+      border-radius: 2px;
+      transform: translateX(-50%);
+      transition: left 0.2s ease;
+      box-shadow: 0 0 8px rgba(255,255,255,0.6);
+    }
+
+    .bar-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .insight-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: rgba(189, 30, 86, 0.08);
+      border-left: 3px solid var(--brand);
+      border-radius: 0 10px 10px 0;
+      font-size: 0.88rem;
+      color: #E5E7EB;
+    }
+
+    .cta-bar {
+      margin-top: 18px;
+      padding: 15px 18px;
+      background: #0F1218;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cta-bar p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 9px 16px;
+      background: var(--brand);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.86rem;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--brand-hover);
+    }
+
+    .info-section h2 {
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+      color: #FFFFFF;
+    }
+
+    .info-section h3 {
+      font-size: 0.98rem;
+      margin: 16px 0 6px;
+      color: #F3F4F6;
+    }
+
+    .info-section p {
+      font-size: 0.92rem;
+      color: #D1D5DB;
+      margin-bottom: 10px;
+    }
+
+    .info-section a {
+      color: #F472B6;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-section a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 0 auto 44px;
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-logo {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid var(--brand);
+      display: block;
+      object-fit: cover;
+    }
+
+    footer a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #F472B6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="logo-link" href="https://betblack.it/" target="_blank" rel="noopener" title="Vai su Betblack.it">
+          <img class="logo-img" src="data:image/jpeg;base64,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" alt="Betblack.it Logo" />
+        </a>
+        <div>
+          <span class="brand-tag">Open Tool · Analisi Slot Online</span>
+          <h1>Calcolatore RTP &amp; Volatilità</h1>
+          <p>Simula il ritorno medio teorico, il margine del banco e la forbice di oscillazione per qualsiasi slot.</p>
+        </div>
+      </div>
+      <a class="header-cta" href="https://betblack.it/" target="_blank" rel="noopener">
+        Vai su Betblack.it &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="teorico" type="button">1. Ritorno Teorico &amp; Volatilità</button>
+      <button class="tab-btn" data-tab="sessione" type="button">2. RTP Reale di Sessione</button>
+    </div>
+
+    <!-- PANEL 1: UNIVERSAL CALCULATOR -->
+    <section id="panel-teorico" class="card panel active">
+      <div class="grid-2">
+        <div>
+          <div class="input-group">
+            <div class="label-row">
+              <label for="rtpNumber">RTP Teorico della Slot (%)</label>
+              <span class="rtp-badge" id="rtpBadge">96,00%</span>
+            </div>
+            <input type="range" id="rtpSlider" min="80" max="99.5" step="0.01" value="96.00" />
+            <input type="number" id="rtpNumber" min="50" max="99.99" step="0.01" value="96.00" />
+            <div class="presets">
+              <button type="button" class="preset-btn" data-rtp="92.00">92% (Basso)</button>
+              <button type="button" class="preset-btn" data-rtp="95.00">95% (Standard)</button>
+              <button type="button" class="preset-btn" data-rtp="96.00">96% (Media Online)</button>
+              <button type="button" class="preset-btn" data-rtp="97.00">97% (Alto)</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label>Modalità di inserimento importo</label>
+          <div class="mode-switch">
+            <button type="button" id="modeBudget" class="active">Importo giocato (€)</button>
+            <button type="button" id="modeSpins">Spin &times; Puntata</button>
+          </div>
+
+          <div id="budgetWrap" class="input-group">
+            <label for="budgetInput">Volume totale giocato (€)</label>
+            <input type="number" id="budgetInput" step="1" min="1" value="100" />
+          </div>
+
+          <div id="spinsWrap" class="grid-2" style="display:none; gap:12px;">
+            <div class="input-group">
+              <label for="spinsCount">Numero di spin</label>
+              <input type="number" id="spinsCount" step="10" min="1" value="200" />
+            </div>
+            <div class="input-group">
+              <label for="betPerSpin">Puntata per spin (€)</label>
+              <input type="number" id="betPerSpin" step="0.10" min="0.01" value="0.50" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-group" style="margin-bottom: 4px;">
+        <label>Livello di Volatilità della Slot</label>
+        <div class="vol-grid" id="volGrid">
+          <button type="button" class="vol-btn" data-vol="bassa">Bassa</button>
+          <button type="button" class="vol-btn" data-vol="medio-bassa">Medio-Bassa</button>
+          <button type="button" class="vol-btn active" data-vol="media">Media</button>
+          <button type="button" class="vol-btn" data-vol="medio-alta">Medio-Alta</button>
+          <button type="button" class="vol-btn" data-vol="alta">Alta</button>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <div class="kpi-box">
+          <div class="kpi-label">Ritorno Medio Teorico</div>
+          <div class="kpi-value" id="resReturn">96,00 €</div>
+          <div class="kpi-sub" id="resReturnSub">Su 100,00 € giocati</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Margine del Banco (House Edge)</div>
+          <div class="kpi-value" id="resEdge">4,00%</div>
+          <div class="kpi-sub" id="resEdgeSub">Costo teorico atteso: 4,00 €</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Valutazione Fascia RTP</div>
+          <div class="kpi-value" id="resRating" style="font-size:1.3rem; margin-top:4px; color: var(--green);">Sopra la media</div>
+          <div class="kpi-sub">Media slot online: 95% – 96%</div>
+        </div>
+      </div>
+
+      <div class="osc-card">
+        <div class="osc-header">
+          <span class="osc-title">Forbice di oscillazione stimata su singola sessione</span>
+          <span class="osc-range-text" id="oscRangeText">71,00 € – 121,00 €</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill" id="barFill"></div>
+          <div class="bar-marker" id="barMarker" title="Ritorno medio teorico"></div>
+        </div>
+        <div class="bar-labels">
+          <span>0 €</span>
+          <span id="barMidLabel">Media teorica: 96,00 €</span>
+          <span id="barMaxLabel">200,00 €</span>
+        </div>
+        <div class="insight-box" id="insightBox"></div>
+      </div>
+
+      <div class="cta-bar">
+        <p>Vuoi verificare l'RTP live degli ultimi 30 giorni o provare le slot in modalità demo gratuita?</p>
+        <a class="cta-btn" href="https://betblack.it/slot-gratis" target="_blank" rel="noopener">
+          Esplora le Slot su Betblack.it &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- PANEL 2: REAL SESSION RTP -->
+    <section id="panel-sessione" class="card panel">
+      <div class="grid-2">
+        <div class="input-group">
+          <label for="sessBet">Totale puntato nella sessione (€)</label>
+          <input type="number" id="sessBet" step="1" min="0.01" value="100" />
+        </div>
+        <div class="input-group">
+          <label for="sessWin">Totale vinto nella sessione (€)</label>
+          <input type="number" id="sessWin" step="1" min="0" value="84" />
+        </div>
+      </div>
+
+      <div class="input-group" style="max-width: 320px;">
+        <label for="sessRefRtp">RTP teorico di riferimento della slot (%)</label>
+        <input type="number" id="sessRefRtp" step="0.01" min="50" max="99.99" value="96.00" />
+      </div>
+
+      <div class="results-grid">
+        <div class="kpi-box">
+          <div class="kpi-label">RTP Reale di Sessione</div>
+          <div class="kpi-value" id="resSessRtp">84,00%</div>
+          <div class="kpi-sub">Formula: (Vinto &divide; Puntato) &times; 100</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Bilancio Netto</div>
+          <div class="kpi-value" id="resSessNet">-16,00 €</div>
+          <div class="kpi-sub" id="resSessNetSub">Sessione in passivo</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Scostamento dal Teorico</div>
+          <div class="kpi-value" id="resSessDiff">-12,00%</div>
+          <div class="kpi-sub">Impatto della varianza nel breve periodo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATIONAL SEO GUIDE -->
+    <article class="card info-section">
+      <h2>Come leggere RTP, Margine del Banco e Volatilità</h2>
+      <p>
+        L'<strong>RTP (Return to Player)</strong> rappresenta la percentuale teorica del volume di gioco che una slot restituisce ai giocatori sul lungo periodo. Il complemento a 100% è l'<strong>House Edge (margine del banco)</strong>: una slot con RTP del 96% ha un margine teorico del 4%.
+      </p>
+      <h3>Perché la volatilità cambia l'esperienza di gioco</h3>
+      <p>
+        Due slot con lo stesso RTP possono comportarsi in modo opposto: una <strong>volatilità bassa</strong> tende a distribuire vincite frequenti ma contenute, mantenendo il saldo più vicino alla media teorica; una <strong>volatilità alta</strong> alterna fasi lunghe senza premi a picchi potenzialmente molto elevati, ampliando notevolmente la forbice dei risultati possibili in una singola sessione.
+      </p>
+      <p>
+        Per guide tecniche, recensioni indipendenti e dati aggiornati sul settore iGaming regolamentato in Italia, visita <a href="https://betblack.it/" target="_blank" rel="noopener">Betblack.it</a> o consulta le <a href="https://betblack.it/crazy-time-stats" target="_blank" rel="noopener">statistiche di Crazy Time</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a href="https://betblack.it/" target="_blank" rel="noopener" title="Betblack.it">
+        <img class="footer-logo" src="data:image/jpeg;base64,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" alt="Betblack.it" />
+      </a>
+      <span>Realizzato da <a href="https://betblack.it/" target="_blank" rel="noopener">Betblack.it</a> — Portale informativo indipendente.</span>
+    </div>
+    <div>
+      Strumento puramente statistico e informativo. Il gioco è vietato ai minori di 18 anni. Gioca responsabilmente.
+    </div>
+  </footer>
+
+  <script>
+    const VOL_CONFIG = {
+      "bassa": {
+        label: "Bassa",
+        spread: 0.12,
+        desc: "Oscillazioni contenute: vincite frequenti di importo ridotto e saldo più stabile attorno alla media teorica."
+      },
+      "medio-bassa": {
+        label: "Medio-Bassa",
+        spread: 0.20,
+        desc: "Ritmo regolare con qualche picco moderato: buon compromesso tra durata della sessione e premi discreti."
+      },
+      "media": {
+        label: "Media",
+        spread: 0.30,
+        desc: "Profilo bilanciato: alterna fasi di mantenimento a bonus di medio impatto con scostamenti moderati."
+      },
+      "medio-alta": {
+        label: "Medio-Alta",
+        spread: 0.45,
+        desc: "Varianza marcata: possono verificarsi serie senza vincite compensate da funzioni bonus più incisive."
+      },
+      "alta": {
+        label: "Alta",
+        spread: 0.65,
+        desc: "Forte varianza nel breve periodo: il risultato reale può discostarsi molto dall'RTP teorico, sia in negativo sia con picchi elevati."
+      }
+    };
+
+    let currentVol = "media";
+    let calcMode = "budget";
+
+    const fmtEur = (n) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+    const fmtPct = (n) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%";
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // RTP sync
+    const rtpSlider = document.getElementById("rtpSlider");
+    const rtpNumber = document.getElementById("rtpNumber");
+    const rtpBadge = document.getElementById("rtpBadge");
+    const budgetInput = document.getElementById("budgetInput");
+    const spinsCount = document.getElementById("spinsCount");
+    const betPerSpin = document.getElementById("betPerSpin");
+
+    function setRtp(val) {
+      const clamped = Math.max(50, Math.min(99.99, parseFloat(val) || 96));
+      rtpNumber.value = clamped.toFixed(2);
+      rtpSlider.value = Math.max(80, Math.min(99.5, clamped)).toFixed(2);
+      rtpBadge.textContent = fmtPct(clamped);
+      updateTeorico();
+    }
+
+    rtpSlider.addEventListener("input", () => {
+      rtpNumber.value = parseFloat(rtpSlider.value).toFixed(2);
+      rtpBadge.textContent = fmtPct(parseFloat(rtpSlider.value));
+      updateTeorico();
+    });
+
+    rtpNumber.addEventListener("input", () => {
+      const v = parseFloat(rtpNumber.value);
+      if (!isNaN(v)) {
+        rtpSlider.value = Math.max(80, Math.min(99.5, v));
+        rtpBadge.textContent = fmtPct(Math.max(0, Math.min(100, v)));
+        updateTeorico();
+      }
+    });
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setRtp(btn.dataset.rtp));
+    });
+
+    // Volatility selector
+    document.querySelectorAll(".vol-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".vol-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentVol = btn.dataset.vol;
+        updateTeorico();
+      });
+    });
+
+    // Bet mode switch
+    document.getElementById("modeBudget").addEventListener("click", () => {
+      calcMode = "budget";
+      document.getElementById("modeBudget").classList.add("active");
+      document.getElementById("modeSpins").classList.remove("active");
+      document.getElementById("budgetWrap").style.display = "block";
+      document.getElementById("spinsWrap").style.display = "none";
+      updateTeorico();
+    });
+
+    document.getElementById("modeSpins").addEventListener("click", () => {
+      calcMode = "spins";
+      document.getElementById("modeSpins").classList.add("active");
+      document.getElementById("modeBudget").classList.remove("active");
+      document.getElementById("budgetWrap").style.display = "none";
+      document.getElementById("spinsWrap").style.display = "grid";
+      updateTeorico();
+    });
+
+    [budgetInput, spinsCount, betPerSpin].forEach((el) => el.addEventListener("input", updateTeorico));
+
+    function updateTeorico() {
+      const rtp = Math.max(0, Math.min(100, parseFloat(rtpNumber.value) || 0));
+      const totalBet = calcMode === "budget"
+        ? Math.max(0, parseFloat(budgetInput.value) || 0)
+        : Math.max(0, (parseFloat(spinsCount.value) || 0) * (parseFloat(betPerSpin.value) || 0));
+
+      const expectedReturn = totalBet * (rtp / 100);
+      const houseEdgePct = 100 - rtp;
+      const expectedLoss = totalBet - expectedReturn;
+
+      document.getElementById("resReturn").textContent = fmtEur(expectedReturn);
+      document.getElementById("resReturnSub").textContent = `Su ${fmtEur(totalBet)} giocati`;
+      document.getElementById("resEdge").textContent = fmtPct(houseEdgePct);
+      document.getElementById("resEdgeSub").textContent = `Costo teorico atteso: ${fmtEur(expectedLoss)}`;
+
+      const ratingEl = document.getElementById("resRating");
+      let rtpLabel = "";
+      if (rtp >= 96) {
+        ratingEl.textContent = "Sopra la media";
+        ratingEl.style.color = "var(--green)";
+        rtpLabel = "RTP competitivo (sopra la media di mercato)";
+      } else if (rtp >= 95) {
+        ratingEl.textContent = "Nella media";
+        ratingEl.style.color = "var(--amber)";
+        rtpLabel = "RTP in linea con la media delle slot online";
+      } else {
+        ratingEl.textContent = "Sotto la media";
+        ratingEl.style.color = "var(--red)";
+        rtpLabel = "RTP sotto la media di mercato (margine del banco più elevato)";
+      }
+
+      const vol = VOL_CONFIG[currentVol];
+      const delta = totalBet * vol.spread;
+      const low = Math.max(0, expectedReturn - delta);
+      const high = expectedReturn + delta;
+      const scaleMax = Math.max(totalBet * 2, high * 1.1, 1);
+
+      document.getElementById("oscRangeText").textContent = `${fmtEur(low)} – ${fmtEur(high)}`;
+      document.getElementById("barMidLabel").textContent = `Media teorica: ${fmtEur(expectedReturn)}`;
+      document.getElementById("barMaxLabel").textContent = fmtEur(scaleMax);
+
+      const leftPct = (low / scaleMax) * 100;
+      const widthPct = Math.max(2, ((high - low) / scaleMax) * 100);
+      const markerPct = (expectedReturn / scaleMax) * 100;
+
+      document.getElementById("barFill").style.left = leftPct + "%";
+      document.getElementById("barFill").style.width = Math.min(100 - leftPct, widthPct) + "%";
+      document.getElementById("barMarker").style.left = Math.min(100, markerPct) + "%";
+
+      document.getElementById("insightBox").innerHTML =
+        `<strong>Lettura combinazione (RTP ${fmtPct(rtp)} + Volatilità ${vol.label}):</strong> ${rtpLabel}. ${vol.desc}`;
+    }
+
+    // Session calculator
+    const sessBet = document.getElementById("sessBet");
+    const sessWin = document.getElementById("sessWin");
+    const sessRefRtp = document.getElementById("sessRefRtp");
+
+    function updateSessione() {
+      const bet = Math.max(0.01, parseFloat(sessBet.value) || 0.01);
+      const win = Math.max(0, parseFloat(sessWin.value) || 0);
+      const ref = parseFloat(sessRefRtp.value) || 96;
+
+      const realRtp = (win / bet) * 100;
+      const net = win - bet;
+      const diff = realRtp - ref;
+
+      document.getElementById("resSessRtp").textContent = fmtPct(realRtp);
+      const netEl = document.getElementById("resSessNet");
+      netEl.textContent = (net >= 0 ? "+" : "") + fmtEur(net);
+      netEl.style.color = net >= 0 ? "var(--green)" : "var(--red)";
+      document.getElementById("resSessNetSub").textContent = net >= 0 ? "Sessione in attivo" : "Sessione in passivo";
+
+      const diffEl = document.getElementById("resSessDiff");
+      diffEl.textContent = (diff >= 0 ? "+" : "") + fmtPct(diff);
+      diffEl.style.color = diff >= 0 ? "var(--green)" : "var(--red)";
+    }
+
+    [sessBet, sessWin, sessRefRtp].forEach((el) => el.addEventListener("input", updateSessione));
+
+    updateTeorico();
+    updateSessione();
+  </script>
+</body>
+</html>
