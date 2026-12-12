@@ -19,7 +19,7 @@ Sviluppato a scopo informativo e statistico da **[Betblack.it](https://betblack.
 
 Una volta attivato GitHub Pages sul branch `main` (cartella `/root`), il tool è accessibile direttamente dal browser all'indirizzo:
 
-`https://betblackita.github.io/calcolatore-rtp-slot/`
+`https://betblackita.github.io/calcolatore-rtp-slot-betblack/`
 
 ---
 
